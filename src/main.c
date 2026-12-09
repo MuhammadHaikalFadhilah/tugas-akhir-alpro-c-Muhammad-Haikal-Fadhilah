@@ -80,6 +80,11 @@ int main() {
             default:
                 printf("[!] Pilihan menu tidak tersedia. Silakan pilih 0 sampai 7.\n");
         }
+
+        if (pilihan != 0) {
+            printf("\nTekan Enter untuk kembali ke menu utama...");
+            bersihkanBuffer();
+        }
     } while (pilihan != 0);
 
     return 0;
