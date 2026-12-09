@@ -26,8 +26,11 @@ Pelacak Anggaran dan Pengeluaran Harian Mahasiswa Kos
 * **Perintah Kompilasi:**
   ```bash
   gcc src/main.c -o program
+```
+- **Cara Menjalankan:**
+  ```bash
+  ./program
+  ```
 
-
-  **Video Presentasi:**
-
-  Link Tautan: https://drive.google.com/drive/folders/1EHXt-STPWToIC5FbTs9l_qkfxmF5GWZV
+## Video Presentasi
+- **Link Video:** [https://drive.google.com/drive/folders/1EHXt-STPWToIC5FbTs9l_qkfxmF5GWZV](https://drive.google.com/drive/folders/1EHXt-STPWToIC5FbTs9l_qkfxmF5GWZV)
